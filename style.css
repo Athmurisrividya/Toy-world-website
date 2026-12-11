@@ -1,0 +1,303 @@
+/* ===== GENERAL SETTINGS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8ed;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background: linear-gradient(135deg, #ff6b6b, #ff9f43);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* ===== NAVIGATION ===== */
+
+nav {
+    background: #ffffff;
+    padding: 15px 5px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 0 3px 10px #00000015;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #ff5757;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #ff9f43;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 350px;
+    padding: 70px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #d63031;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff4757;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e84118;
+    transform: scale(1.05);
+}
+
+/* ===== TOYS SECTION ===== */
+
+#toys {
+    padding: 45px 15px;
+    text-align: center;
+}
+
+#toys h2 {
+    color: #ff4757;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.toy-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ===== TOY CARDS ===== */
+
+.toy-card {
+    background: white;
+    border-radius: 18px;
+    padding: 12px;
+    box-shadow: 0 5px 18px #00000012;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.toy-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #00000020;
+}
+
+.toy-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.toy-card h3 {
+    color: #2d3436;
+    font-size: 17px;
+    margin: 12px 0 8px;
+}
+
+.toy-card p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.toy-card h4 {
+    color: #e84118;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+/* ===== BUTTONS ===== */
+
+.toy-card button {
+    background: #00b894;
+    color: white;
+    border: none;
+    padding: 11px 15px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toy-card button:hover {
+    background: #008f72;
+}
+
+/* ===== ABOUT SECTION ===== */
+
+#about {
+    background: #dff9fb;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+#about h2 {
+    color: #0984e3;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+#about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* ===== CONTACT SECTION ===== */
+
+#contact {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fff0f5;
+}
+
+#contact h2 {
+    color: #e84393;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    margin: 10px;
+    font-size: 15px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: #2d3436;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* ===== MOBILE RESPONSIVE DESIGN ===== */
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        min-height: 300px;
+        padding: 45px 15px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .toy-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .toy-card {
+        padding: 9px;
+    }
+
+    .toy-card img {
+        height: 110px;
+    }
+
+    .toy-card h3 {
+        font-size: 15px;
+    }
+
+    .toy-card p {
+        font-size: 12px;
+    }
+
+    .toy-card button {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+}
+
+/* ===== TABLET AND DESKTOP ===== */
+
+@media screen and (min-width: 768px) {
+
+    .toy-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .toy-card img {
+        height: 190px;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+}
